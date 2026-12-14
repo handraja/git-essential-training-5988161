@@ -2,3 +2,5 @@
 node_modules
 .tmp
 npm-debug.log
+newname copy.md
+folder2/*.md
